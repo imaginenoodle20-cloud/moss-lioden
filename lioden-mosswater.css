@@ -1,0 +1,306 @@
+/* ==========================================================
+   LIODEN MOSSWATER - original sitewide theme (mossy cavern + fireflies)
+   Host this file online, then link it from your bio.
+   Change the colors in :root to restyle everything at once.
+   ========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap');
+
+:root {
+  --night: #111e24;
+  --dusk: #204b43;
+  --dusk-light: #365e45;
+  --ember: #83a83e;
+  --gold: #c7df83;
+  --cream: #edf6dc;
+  --muted: #a5e9e3;
+  --panel: rgba(15, 37, 36, 0.72);
+  --shadow: 1px 1px 6px rgba(0, 0, 0, 0.6);
+  --radius: 10px;
+}
+
+/* ---------- Page ---------- */
+body {
+  background: #111e24 url("https://i.pinimg.com/originals/21/e2/8f/21e28fc14365924f2e4b46ef56fe3f7a.gif") center center / cover no-repeat fixed !important;
+  color: var(--cream) !important;
+  font-family: "Lora", Georgia, serif;
+}
+
+a:link,
+a:visited {
+  color: var(--gold) !important;
+  transition: color 0.3s;
+}
+a:hover {
+  color: var(--ember) !important;
+}
+
+h1, h2, h3 {
+  color: var(--gold);
+  text-shadow: var(--shadow);
+}
+h1 {
+  text-align: center;
+}
+
+/* ---------- Main layout ---------- */
+.container.main {
+  background: var(--panel);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.col-md-9 {
+  color: var(--cream) !important;
+}
+
+/* ---------- Navigation ---------- */
+.navbar {
+  background: linear-gradient(90deg, var(--dusk-light), var(--dusk)) !important;
+  border: none !important;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.navbar-default .navbar-nav > li > a {
+  background: transparent;
+  color: var(--cream) !important;
+  transition: 0.3s;
+}
+.navbar-default .navbar-nav > li > a:hover {
+  background: var(--ember);
+  color: var(--night) !important;
+  border-radius: 20px;
+}
+.topbar {
+  background: var(--dusk-light);
+  color: var(--gold) !important;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.breadcrumb {
+  background: var(--dusk-light) !important;
+  border-radius: 6px;
+}
+.breadcrumb .active {
+  color: var(--gold);
+}
+
+/* ---------- Panels, tables, alerts ---------- */
+.panel,
+.feature,
+.item {
+  background: var(--dusk) !important;
+  color: var(--cream) !important;
+  border: 1px solid var(--dusk-light) !important;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.item-header {
+  background: var(--dusk-light) !important;
+  color: var(--gold) !important;
+  border-radius: var(--radius);
+}
+.table {
+  background: rgba(23, 53, 47, 0.72);
+  color: var(--cream) !important;
+  border-collapse: separate;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+th,
+.top,
+.bottom {
+  background: linear-gradient(90deg, var(--ember), var(--gold)) !important;
+  color: var(--night) !important;
+  border-radius: 6px;
+  text-shadow: none;
+}
+.table .left,
+.inner-table .left {
+  background: var(--dusk-light) !important;
+  color: var(--cream) !important;
+}
+.inner-table .right {
+  background: var(--dusk) !important;
+}
+.alert {
+  background: var(--dusk-light);
+  color: var(--cream) !important;
+  border: 1px solid var(--ember);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+/* ---------- Bars ---------- */
+.progress {
+  background: var(--night);
+  border-radius: 20px;
+}
+.progress-bar {
+  background: linear-gradient(var(--gold), var(--ember));
+  border-radius: 20px;
+}
+
+/* ---------- Forms and buttons ---------- */
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+select,
+textarea {
+  background: var(--night) !important;
+  color: var(--cream) !important;
+  border: 1px solid var(--dusk-light) !important;
+  border-radius: 8px;
+}
+input[type="submit"],
+button.button {
+  background: linear-gradient(var(--gold), var(--ember)) !important;
+  color: var(--night) !important;
+  border: none !important;
+  border-radius: var(--radius);
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+input[type="submit"]:hover,
+button.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 10px var(--gold);
+}
+#commentBox,
+div.comment {
+  background: var(--dusk-light) !important;
+  color: var(--cream) !important;
+  border-radius: 8px;
+}
+
+/* ---------- Scrollbar and selection ---------- */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--night);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ember);
+  border-radius: 10px;
+}
+::selection {
+  background: var(--gold);
+  color: var(--night);
+}
+
+/* ==========================================================
+   PROFILE BOX (used in the bio HTML)
+   ========================================================== */
+.dusk-box {
+  width: 90%;
+  max-width: 580px;
+  margin: 20px auto;
+  background: var(--panel);
+  border: 1px solid var(--dusk-light);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+.dusk-links {
+  background: linear-gradient(90deg, var(--dusk-light), var(--ember));
+  padding: 8px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.dusk-links a:link,
+.dusk-links a:visited {
+  color: var(--cream) !important;
+}
+.dusk-links a:hover {
+  color: var(--night) !important;
+}
+.dusk-content {
+  padding: 14px 18px;
+  max-height: 260px;
+  overflow-y: auto;
+  text-align: left;
+}
+.dusk-content h3 {
+  margin: 0 0 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--ember);
+}
+.dusk-credit {
+  text-align: center;
+  font-size: 11px;
+  padding: 6px;
+  opacity: 0.7;
+}
+
+/* ==========================================================
+   FIREFLIES
+   ========================================================== */
+.fireflies {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+}
+.firefly {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffe9a8;
+  box-shadow: 0 0 10px 3px rgba(255, 214, 102, 0.8);
+  opacity: 0;
+  animation: ff-wander var(--t) ease-in-out infinite alternate,
+             ff-blink var(--b) ease-in-out infinite;
+  animation-delay: var(--d), var(--d);
+}
+
+@keyframes ff-wander {
+  0%   { transform: translate(0, 0); }
+  35%  { transform: translate(var(--dx), calc(var(--dy) * -1)); }
+  70%  { transform: translate(calc(var(--dx) * -0.6), var(--dy)); }
+  100% { transform: translate(calc(var(--dx) * 0.4), calc(var(--dy) * -0.5)); }
+}
+@keyframes ff-blink {
+  0%, 100% { opacity: 0; }
+  50%      { opacity: 1; }
+}
+
+.firefly:nth-child(1)  { --x: 8%;  --y: 20%; --dx: 60px;  --dy: 40px;  --t: 9s;  --b: 4s; --d: 0s; }
+.firefly:nth-child(2)  { --x: 20%; --y: 70%; --dx: -50px; --dy: 30px;  --t: 11s; --b: 5s; --d: 1s; }
+.firefly:nth-child(3)  { --x: 32%; --y: 35%; --dx: 70px;  --dy: -45px; --t: 8s;  --b: 3s; --d: 2s; }
+.firefly:nth-child(4)  { --x: 45%; --y: 80%; --dx: 40px;  --dy: 50px;  --t: 12s; --b: 6s; --d: 0.5s; }
+.firefly:nth-child(5)  { --x: 55%; --y: 15%; --dx: -60px; --dy: 40px;  --t: 10s; --b: 4s; --d: 3s; }
+.firefly:nth-child(6)  { --x: 65%; --y: 60%; --dx: 55px;  --dy: -35px; --t: 9s;  --b: 5s; --d: 1.5s; }
+.firefly:nth-child(7)  { --x: 75%; --y: 30%; --dx: -45px; --dy: 55px;  --t: 13s; --b: 3s; --d: 2.5s; }
+.firefly:nth-child(8)  { --x: 85%; --y: 75%; --dx: 50px;  --dy: 40px;  --t: 10s; --b: 6s; --d: 0s; }
+.firefly:nth-child(9)  { --x: 92%; --y: 45%; --dx: -40px; --dy: -50px; --t: 11s; --b: 4s; --d: 4s; }
+.firefly:nth-child(10) { --x: 15%; --y: 50%; --dx: 45px;  --dy: -60px; --t: 14s; --b: 5s; --d: 3.5s; }
+.firefly:nth-child(11) { --x: 50%; --y: 50%; --dx: -70px; --dy: 30px;  --t: 12s; --b: 3s; --d: 1s; }
+.firefly:nth-child(12) { --x: 70%; --y: 90%; --dx: 35px;  --dy: -40px; --t: 9s;  --b: 4s; --d: 2s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .firefly {
+    animation: none;
+    opacity: 0.6;
+  }
+}
+
+/* Mosswater refinements */
+.container.main { max-width: 1100px; background: var(--panel) !important; border: 1px solid #83a83e88; }
+.panel, .feature, .item { background: rgba(22,49,43,.88) !important; }
+.dusk-box { border: 2px solid #83a83e; background: rgba(12,31,30,.94); }
+.dusk-links { background: #294f40; }
+.dusk-content { max-height: none; }
+.moss-title { text-align:center; letter-spacing: 3px; font-size: 24px; color: var(--gold); padding: 15px 8px 5px; }
+.moss-subtitle { text-align:center; color: var(--muted); font-size: 12px; letter-spacing: 2px; }
+.moss-divider { height: 1px; margin: 16px 0; background: linear-gradient(90deg,transparent,#83a83e,#a5e9e3,#83a83e,transparent); }
+.moss-collection { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.moss-group { background: #204b4388; border: 1px solid #83a83e55; padding: 12px; border-radius: 8px; }
+.moss-group h4 { color: var(--gold); margin: 0 0 8px; }
+.moss-group p { margin: 4px 0; }
+.moss-yes { color: #c7df83; } .moss-no { color: #a1b5af; }
+.moss-sprite { display:block; margin: 10px auto; max-width: 175px; height:auto; }
+@media(max-width:600px){ .moss-collection {grid-template-columns:1fr;} }
